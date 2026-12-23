@@ -1,0 +1,79 @@
+# University material is not included.
+# (Written as two lines so single files can be allowed below; a plain "university/" would block that.)
+university/**
+!university/**/
+
+# University files that are included:
+!university/practices/01-combinatorics-and-conditional-probability-my-notes.pdf
+!university/practices/01-combinatorics-and-conditional-probability-my-solutions.pdf
+!university/practices/02-expected-value-distributions-limit-theorems-my-solutions.pdf
+!university/practices/06-maximum-likelihood-estimation-my-notes.pdf
+!university/practices/08-confidence-intervals-and-parametric-tests-my-notes.pdf
+!university/practices/10-nonparametric-tests-and-regression-my-notes.pdf
+
+# Local working folders and originals
+_unsorted/
+_duplicates/
+*.original.*
+
+# Videos never go to GitHub
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wmv
+*.m4v
+
+# Local organizer files
+.organizer-undo-*.json
+.study-state.json
+
+# Secrets, third-party libraries and build output (never uploaded)
+.env
+vendor/
+**/storage/framework/
+**/storage/logs/
+bin/
+obj/
+.vs/
+node_modules/
+__pycache__/
+.pixi/
+.idea/
+target/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.exe
+*.class
+*.o
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.s3db
+*.sl3
+*.mdb
+*.accdb
+*.mdf
+*.ldf
+*.ndf
+*.frm
+*.ibd
+*.dump
+*.dmp
+*.kdbx
+*.mv.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-journal
+._*
+
+# Local check files (not uploaded)
+SECURITY.md
+.security-check.json
