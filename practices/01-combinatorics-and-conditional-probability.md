@@ -31,7 +31,7 @@ Count numerator and denominator *in the same model*: both ordered or both unorde
 
 > **Example (without replacement).** A box of 12 bulbs has 4 faulty ones; pick 3. $P(\text{exactly one faulty}) = \frac{\binom{4}{1}\binom{8}{2}}{\binom{12}{3}} = \frac{112}{220} \approx 0.51$. The same pattern solves "exactly $k$ refurbished computers" and "exactly $k$ hits in a lottery": $\binom{\text{marked}}{k}\binom{\text{unmarked}}{\text{rest}} / \binom{\text{all}}{\text{drawn}}$.
 
-> **Example (balls into boxes).** Put $n$ distinguishable balls into $n$ boxes at random ($n^n$ outcomes). Every box gets a ball: $n!/n^n$. Exactly one box empty: pick the empty box and the box with two balls ($n(n-1)$), pick its two balls ($\binom{n}{2}$), place the rest ($(n-2)!$), giving $\binom{n}{2} n!/n^n$. For $n = 3$: $6/27$ and $18/27$.
+> **Example (balls into boxes).** Put $n$ distinguishable balls into $n$ boxes at random ($n^n$ outcomes). Every box gets a ball: $n!/n^n$. Exactly one box empty: pick the empty box and the box with two balls ($`n(n-1)`$), pick its two balls ($\binom{n}{2}$), place the rest ($(n-2)!$), giving $\binom{n}{2} n!/n^n$. For $n = 3$: $6/27$ and $18/27$.
 
 > **Pitfall.** Shoe or sock pair questions: decide first whether the two shoes of a pair are distinguishable (left/right). Counting ordered draws $20 \cdot 19 \cdot 18 \cdot 17$ is fine as long as the favourable cases are counted in order too.
 
